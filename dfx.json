@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "evooting_backend": {
+      "main": "src/evooting_backend/main.mo",
+      "type": "motoko"
+    },
+    "evooting_frontend": {
+      "dependencies": [
+        "evooting_backend"
+      ],
+      "source": [
+        "src/evooting_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "evooting_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
